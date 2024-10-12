@@ -83,3 +83,12 @@ O padrão **MVC** é amplamente adotado em frameworks de desenvolvimento web. Do
 
 O padrão **MVC** é uma das abordagens mais eficazes para o desenvolvimento de software modular e escalável. Sua separação de responsabilidades em **Model**, **View** e **Controller** promove organização, manutenibilidade e testabilidade. No entanto, a verbosidade e a complexidade podem ser desvantagens em projetos pequenos ou com requisitos mais simples. Mesmo assim, o **MVC** continua sendo amplamente adotado em projetos maiores e mais complexos, onde sua estrutura modular facilita a colaboração e a manutenção ao longo do tempo.
 
+---
+
+### Referências Bibliográficas
+
+* **Higor**. (2013). *Introdução ao Padrão MVC*. DevMedia. Disponível em: [https://www.devmedia.com.br/introducao-ao-padrao-mvc/29308](https://www.devmedia.com.br/introducao-ao-padrao-mvc/29308).
+
+* **Microsoft**. *Visão geral do ASP.NET Core MVC*. Disponível em: [https://learn.microsoft.com/pt-br/aspnet/core/mvc/overview?view=aspnetcore-8.0](https://learn.microsoft.com/pt-br/aspnet/core/mvc/overview?view=aspnetcore-8.0).
+
+* **Cozac, Eugeniu**. (23 de março de 2022). *A Arquitetura MVC em Angular*. Medium. Disponível em: [https://eugeniucozac.medium.com/the-mvc-architecture-in-angular-9eecd586bb94](https://eugeniucozac.medium.com/the-mvc-architecture-in-angular-9eecd586bb94).
